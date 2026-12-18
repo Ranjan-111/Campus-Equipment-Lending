@@ -1,7 +1,7 @@
 # Lab 02 verification
 
-Student: Priyansu Ranjan Kumar | 25 BCS 10705 | Group A  
-Email: priyansu.25bcs10705@sst.scaler.com  
+Student: Priyansu Ranjan Kumar | 25 BCS 10705 | Group A
+Email: priyansu.25bcs10705@sst.scaler.com
 Verified on: 18 December 2026 (Asia/Kolkata)
 
 ## Automated API tests
