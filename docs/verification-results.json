@@ -1,0 +1,29 @@
+{
+  "result": "PASS",
+  "database": "H2 file database in isolated temporary directory",
+  "checks": [
+    "Created sample desk and Camera CAM-014 via HTTP (201)",
+    "Mixed-case complete-tag searches passed",
+    "Owner listing lookup passed",
+    "Stopped the JVM and restarted with the same database",
+    "Both records, generated IDs, tags and owner relationship survived"
+  ],
+  "profile": {
+    "id": 1,
+    "name": "Media Lab Lending Desk",
+    "email": "media-desk@example.test",
+    "summary": "Camera and audio equipment",
+    "tags": [
+      "media"
+    ]
+  },
+  "listing": {
+    "id": 1,
+    "name": "Camera CAM-014",
+    "description": "Mirrorless camera kit with battery and bag",
+    "tags": [
+      "camera"
+    ],
+    "ownerId": 1
+  }
+}
